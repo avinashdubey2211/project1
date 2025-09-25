@@ -1116,6 +1116,15 @@ import React, { useRef, useState, useEffect } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react"; 
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa"; 
 import { useNavigate } from "react-router-dom";
+import {
+  FaWhatsapp,
+  FaPhoneAlt,
+  FaInstagram,
+  FaFacebook,
+  FaYoutube,
+  FaLinkedin,
+} from "react-icons/fa";
+import { FaRegCopyright } from "react-icons/fa";
 
 export default function Mobile_All() {
   const navigate = useNavigate();
@@ -1133,21 +1142,21 @@ export default function Mobile_All() {
       name: "Apple iPhone 17 Pro Max ( Cosmic Orange, 256GB )",
       price: "₹1,49,990",
       img: "https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/Apple-iPhone-17-Pro-Max-Cosmic-Orange-256GB-front-back-view.png",
-    //   path: "./mobile_page",
+      path: "./mobile_page",
     },
        {
       id: 1,
       name: "Apple iPhone 17 Pro Max ( Cosmic Orange, 256GB )",
       price: "₹1,49,990",
       img: "https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/Apple-iPhone-17-Pro-Max-Cosmic-Orange-256GB-front-back-view.png",
-    //   path: "./mobile_page",
+      path: "./mobile_page",
     },
     {
       id: 2,
       name: "Samsung Galaxy Z Fold7 5G ( Blue Shadow, 12GB-512GB )",
       color: "Carbon Black,8GB-512GB",
       price: "₹1,86,999",
-    //   path: "./mobile_page",
+      path: "./mobile_page",
       img: "https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/Samsung-galaxy-z-fold-7-5g-blue-shadow-512gb-12gb-ram-Front-Back-Fold-View.png",
     },
     {
@@ -1155,7 +1164,7 @@ export default function Mobile_All() {
       name: "Samsung Galaxy Z Flip7 5G ( Coral Red, 12GB-512GB )",
       color: "Natural Silver,8GB-512GB",
       price: "₹1,21,990",
-    //   path: "./mobile_page",
+      path: "./mobile_page",
       img: "https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/Samsung-galaxy-z-flip7-5g-coral-red-12gb-512gb-Full-View.png",
     },
 
@@ -1165,7 +1174,7 @@ export default function Mobile_All() {
     name: "Apple iPhone 17 ( Black, 512GB )",
     color: "Mecha Gray,16GB-512GB",
     price: "₹1,02,990",
-    //  path: "./mobile_page",
+     path: "./mobile_page",
     // off: "28% OFF",
   img: "https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/Apple-iphone-17-black-512gb-Front-Back-View.png"  },
   {
@@ -1173,7 +1182,7 @@ export default function Mobile_All() {
     name: "Vivo Y400 5G ( Olive Green, 8GB-256GB )",
     color: "Mica Silver,8GB-512GB",
     price: "₹23,999",
-    //  path: "./mobile_page",
+     path: "./mobile_page",
     // off: "11% OFF",
   img: "https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/Vivo-y400-5g-olive-green-8gb-256gb-Front-Back-View.png"  },
   {
@@ -1181,7 +1190,7 @@ export default function Mobile_All() {
     name: "Realme 15 Pro 5G ( Flowing Silver, 12GB-256GB )",
     color: "Arctic Grey,8GB-512GB",
     price: "₹35,999",
-    //  path: "./mobile_page",
+     path: "./mobile_page",
     // off: "15% OFF",
   img: "https://img-prd-pim.poorvika.com/product/Realme-15-pro-5g-flowing-silver-12gb-256gb-Front-Back-View.webp"  },
   {
@@ -1189,7 +1198,7 @@ export default function Mobile_All() {
     name: "Realme 15 5G ( Flowing Silver, 12GB-256GB )",
     color: "Cool Silver,16GB-512GB",
     price: "₹29,999",
-    //  path: "./mobile_page",
+     path: "./mobile_page",
     // off: "36% OFF",
   img: "https://img-prd-pim.poorvika.com/product/Realme-15-5g-flowing-silver-12gb-256gb-Front-Back-View.webp"  },
   {
@@ -1197,7 +1206,7 @@ export default function Mobile_All() {
     name: "Samsung Galaxy Z Flip7 FE 5G ( White, 8GB-256GB )",
     color: "Platinum Silver,16GB-512GB ",
     price: "₹95,999",
-    //  path: "./mobile_page",
+     path: "./mobile_page",
     // off: "2% OFF",
   img: "https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/Samsung-galaxy-z-flip7-fe-5g-white-8gb-256gb-Full-View-Image.png"  },
   {
@@ -1205,7 +1214,7 @@ export default function Mobile_All() {
     name: "Vivo V60 5G ( Auspicious Gold, 16GB-512GB )",
     color: "Luna Grey,24GB-512GB",
     price: "₹45,999",
-    //  path: "./mobile_page",
+     path: "./mobile_page",
     // off: "10% OFF",
   img: "https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/Vivo-v60-5g-auspicious-gold-16gb-512gb-Front-Back-View.png"  },
   {
@@ -1213,7 +1222,7 @@ export default function Mobile_All() {
     name: "Tecno Pova 7 5G ( Geek Black, 8GB-256GB )",
     color: "Cool Silver,8GB-512GB",
     price: "₹15,999",
-    //  path: "./mobile_page",
+     path: "./mobile_page",
     // off: "20% OFF",
   img: "https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/Tecno-pova-7-5g-geek-black-8gb-256gb-Front-Back-View.png"  },
 ];
@@ -1428,7 +1437,10 @@ export default function Mobile_All() {
           </div>
         </div>
         <div ref={scrollRef1} className="flex overflow-x-auto gap-3 scroll-smooth pb-3">
-          {products.map((p, i) => <ProductCard key={i} p={p} i={i} />)}
+          {products.map((p, i) => <ProductCard key={i} p={p} i={i} 
+
+            
+          />)}
         </div>
       </div>
   {/* simple page */}
@@ -1438,10 +1450,10 @@ export default function Mobile_All() {
       {/* Section 2 */}
       <div className="p-5">
         <div className="flex justify-between items-center mb-3">
-          <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-800">Apple iPhone Air</h2>
+          <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-800"> iPhone Air</h2>
           <div className="flex gap-2">
             <button onClick={() => navigate("/laptop_all")}
-              className="text-blue-600 text-xs sm:text-sm md:text-base hover:underline">See All</button>
+              className="text-blue-600 text-xs sm:text-sm sm:gap-6 md:text-base hover:underline">See All</button>
             <button onClick={() => scroll(scrollRef2, "left")} className="p-2 bg-gray-200 rounded-full"><ChevronLeft /></button>
             <button onClick={() => scroll(scrollRef2, "right")} className="p-2 bg-gray-200 rounded-full"><ChevronRight /></button>
           </div>
@@ -1461,10 +1473,10 @@ export default function Mobile_All() {
       {/* Section 3 */}
       <div className="p-5">
         <div className="flex justify-between items-center mb-3">
-          <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-800">Apple iPhone 17</h2>
+          <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-gray-800"> iPhone 17</h2>
           <div className="flex gap-2">
             <button onClick={() => navigate("/laptop_all")}
-              className="text-blue-600 text-xs sm:text-sm md:text-base hover:underline">See All</button>
+              className="text-blue-600 text-xs sm:text-sm md:text-base hover:underline sm:px-5">See All</button>
             <button onClick={() => scroll(scrollRef3, "left")} className="p-2 bg-gray-200 rounded-full"><ChevronLeft /></button>
             <button onClick={() => scroll(scrollRef3, "right")} className="p-2 bg-gray-200 rounded-full"><ChevronRight /></button>
           </div>
@@ -1533,6 +1545,149 @@ export default function Mobile_All() {
   </div>
 
     </div>
+
+
+    <footer className="bg-white font-bold text-black px-4 sm:px-6 md:px-12 py-6 border-t">
+          {/* Top Social Icons */}
+          <div className="flex justify-center flex-wrap border-b pb-4 gap-3 sm:gap-4 text-xs sm:text-sm">
+            <a
+              href="https://wa.me/919876543210"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center px-2 sm:px-4 py-2 hover:opacity-80"
+            >
+              <FaWhatsapp className="mr-2 text-green-500 text-lg" /> WhatsApp Us
+            </a>
+            <a
+              href="tel:+919876543210"
+              className="flex items-center px-2 sm:px-4 py-2 hover:opacity-80"
+            >
+              <FaPhoneAlt className="mr-2 text-blue-500 text-lg" /> Talk To Us
+            </a>
+            {/* <a ... /> */}
+            {/* <a ... /> */}
+            {/* <a ... /> */}
+            <a
+              href="https://www.youtube.com/poorvika"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center px-2 sm:px-4 py-2 hover:opacity-80"
+            >
+              <FaYoutube className="mr-2 text-red-600 text-lg" /> @Poorvika
+            </a>
+            <a
+              href="https://www.linkedin.com/in/avinash-dubey-13a688224/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center px-2 sm:px-4 py-2 hover:opacity-80"
+            >
+              <FaLinkedin className="mr-2 text-blue-600 text-lg" /> @Poorvika
+            </a>
+          </div>
+    
+          {/* Main Footer Section */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-9 mt-6 text-sm">
+            <div>
+              <h3 className="font-bold mb-2 text-base">Contact Information</h3>
+              <p className="text-gray-700 font-normal text-sm sm:text-base">
+                <strong>Head Office</strong> <br />
+                Poorvika Mobiles Pvt Ltd <br />
+                Admin Office No.30, Arcot Road, <br />
+                Kodambakkam, Chennai-600 024.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-bold mb-2 text-base">Support</h3>
+              <ul className="space-y-1 text-gray-700 font-normal">
+                <li><a href="#" className="hover:underline">Contact Us</a></li>
+                <li><a href="#" className="hover:underline">Site Map</a></li>
+                <li><a href="#" className="hover:underline">One Assist</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-bold mb-2 text-base">Policies</h3>
+              <ul className="space-y-1 text-gray-700 font-normal">
+                <li><a href="#" className="hover:underline">T & C</a></li>
+                <li><a href="#" className="hover:underline">Privacy Policy</a></li>
+                <li><a href="#" className="hover:underline">CSR & Whistle Blower Policy</a></li>
+                <li><a href="#" className="hover:underline">Return, Replacement & Refund</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-bold mb-2 text-base">Opportunities</h3>
+              <a href="#" className="hover:underline text-gray-700 font-normal">Careers</a>
+            </div>
+            <div>
+              <h3 className="font-bold mb-2 text-base">Know More</h3>
+              <ul className="space-y-1 text-gray-700 font-normal">
+                <li><a href="#" className="hover:underline">About Us</a></li>
+                <li><a href="#" className="hover:underline">Our Stores</a></li>
+                <li><a href="#" className="hover:underline">Service Centres</a></li>
+              </ul>
+            </div>
+          </div>
+    
+          {/* About Section */}
+          <div className="mt-8 text-xs sm:text-sm leading-relaxed text-gray-700 font-normal">
+            <h3 className="font-bold text-base">About Us:</h3>
+            <p className="mt-2">
+              Poorvika leads India as the Largest Tech and Appliance Omnichannel
+              Retailer, using innovative strategies that provide wider access to
+              latest Premium Technology. Our services span across 470+ Showrooms in
+              India, covering Tamil Nadu, Karnataka, Pondicherry, and Maharashtra,
+              including an ever-growing legacy of Poorvika Appliances Showrooms in
+              Tamil Nadu. Poorvika sells a wide category of Gadgets and Appliances,
+              both Online and Offline ranging from the Best Smartphones, ACs,
+              Refrigerators, Washing Machines, Laptops, All-in-one PCs, Customized
+              PCs, Gaming Gears, Smart Devices, Smart TVs, Peripherals to many
+              remarkable Accessories and Household Needs. Through www.poorvika.com,
+              Poorvika's popular E-Commerce portal, Customers across India place
+              their orders in just a click and gets them delivered Safely...
+            </p>
+          </div>
+    
+          {/* Bottom Section */}
+          <div className="mt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-600">
+            <div className="flex gap-3">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe9fXKmLVufZYVfBEouJOFaCdExjozEbFrkQ&s"
+                alt="Google Play"
+                className="h-20 sm:h-30 lg:h-30"
+              />
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJpGdTsZwZpjg4U08tTUqXZI2C7Jcp6NxjZRibju1uN7bBnXTpnHIsJ0Q&s"
+                alt="App Store"
+                className="h-20 sm:h-30 lg:h-30"
+              />
+            </div>
+            <p className="mt-4 md:mt-0 flex items-center text-center">
+              <FaRegCopyright className="mr-1" /> 2025 Poorvika Mobiles Pvt Ltd
+            </p>
+          </div>
+          <div className="flex flex-col items-center p-4">
+      <p className="font-semibold mb-3 text-center text-sm sm:text-base">
+        Our EMI Partners
+      </p>
+      
+      <div className="flex flex-wrap justify-center gap-4">
+        <img
+          src="https://img.poorvika.com/cdn-cgi/image/width=772,height=454,quality=50/common/bajaj.png"
+          alt="Bajaj Finserv"
+          className="h-6 sm:h-8 object-contain"
+        />
+        <img
+          src="https://img.poorvika.com/cdn-cgi/image/width=772,height=454,quality=50/common/foot-hdfc.png"
+          alt="HDFC Bank"
+          className="h-6 sm:h-8 object-contain"
+        />
+        <img
+          src="https://img.poorvika.com/cdn-cgi/image/width=772,height=454,quality=50/common/home-credit.png"
+          alt="Home Credit"
+          className="h-6 sm:h-8 object-contain"
+        />
+      </div>
+    </div>
+        </footer>
     </div>
   );
 }

@@ -513,9 +513,9 @@ const Mobile_Page = () => {
     </button>
   </div>
 </div>
-<div className="w-full px-2 sm:px-6 lg:px-10 py-4">
+<div className="w-full px-2 sm:px-6 lg:px-17 py-4">
   <div className="overflow-x-auto scrollbar-hide">
-    <div className="flex gap-4 sm:gap-6 lg:gap-8 bg-[#fef2e6] py-3 px-4 rounded-lg shadow-sm min-w-max">
+    <div className="flex gap-4 sm:gap-6 lg:gap-16 bg-[#fef2e6] py-3 px-4 rounded-lg shadow-sm min-w-max">
       {[
         "Overview",
         "Detail Spaces",

@@ -3847,13 +3847,13 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
 
 {/* Left Side - Filters */}
 <div className="md:sticky  border-2 border-gray-300  top-20 md:w-1/4 flex flex-col gap-3 bg-white p-2  shadow-lg max-h-[91vh] overflow-y-scroll">
-  <h2 className="text-2xl font-bold text-gray-900 border-b border-gray-600 pb-3">
+  <h2 className="text-xl font-bold text-[#182c42] border-b border-gray-600 pb-3">
     Filters
   </h2>
 
   {/* Clear All */}
   <div className="flex justify-between items-center mb-4">
-    <span className="font-sans text-gray-800 text-sm font-medium ">Applied Filters</span>
+    <span className="font-sans text-[#182c42] text-sm font-medium ">Applied Filters</span>
     <button
       onClick={() => {
         setSelectedFilters({
@@ -3888,7 +3888,7 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
   {expandedSections.price && (
   <div className="mt-3">
     {/* Top labels */}
-    <div className="flex justify-between text-gray-700 text-xs font-medium mb-2">
+    <div className="flex justify-between text-[#100c31] text-xs font-medium mb-2">
       <span>₹{priceRange[0].toLocaleString()}</span>
       <span>₹{priceRange[1].toLocaleString()}</span>
     </div>
@@ -3928,10 +3928,10 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
       )}
     />
 
-   <div className="flex items-center justify-between text-[#574a51] font-bold py-4 text-xs px-8">
+   <div className="flex items-center justify-between text-[#574a51] font-bold py-4  gap-2 text-xs px-9">
   <span>₹1,000</span>-
   <span>₹2,00,000</span>
-  <button className="text-orange-400 text-2xl rounded-3xl border px-1 py-1">Go</button>
+  <button className="font-sans text-base font-normal leading-5 text-[#ff6c00] rounded-3xl border border-[#898989] px-1 py-1 p-2">Go</button>
 </div>
 
   </div>
@@ -3981,35 +3981,55 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
 
 
       {/* Right Side - Products */}
-      <div className="md:w-2/3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {product_list.map((product) => (
-          <div
-            key={product.variant_id}
-            className="rounded-xl shadow-md hover:shadow-xl transition p-4 flex flex-col items-center cursor-pointer bg-white"
-            onClick={() => setSelectedProduct(product)}
-          >
-            <img
-              src={product.image}
-              alt={product.variant_name}
-              className="w-full h-48 object-contain mb-3 rounded-lg"
-            />
-            <h3 className="text-xs text-center text-gray-800 mb-2">
-              {product.variant_name}
-            </h3>
-            <div className="flex items-center justify-between w-full px-2 mb-2">
-              <p className="text-green-600 font-bold text-lg">
-                ₹{product.price.toLocaleString()}
-              </p>
-              <p className="text-gray-500 text-sm">{product.stock_sataus}</p>
-            </div>
-            {/* <button className="mt-auto bg-blue-600 text-white px-4 py-1 rounded-lg hover:bg-blue-700 text-sm w-full">
-              {product.whishlist_status}
-            </button> */}
-          </div>
-        ))}
-      </div>
+    <div className="h-full w-full p-2">
+  {/* Top Section */}
+  <button className="bg-[#ecfeea] font-sans text-xs font-normal leading-5 text-black border border-green-400 h-7 w-auto px-2">
+    SLUG:new-laptops
+  </button>
 
+  <div className="w-full px-3 py-4">
+    <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-10 text-[14px] ">
+      <p className="whitespace-nowrap">Found - 155 of 14504</p>
+
+      <div className="flex flex-wrap gap-6 items-center justify-start md:justify-end font-sans text-xs font-normal leading-4 text-black">
+        <p className="whitespace-nowrap">Most Relevant</p>
+        <p className="whitespace-nowrap">top review</p>
+        <p className="whitespace-nowrap">price high to low</p>
+        <p className="whitespace-nowrap">price low to high</p>
+      </div>
     </div>
+  </div>
+
+  {/* Product Cards Section */}
+  <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    {product_list.map((product) => (
+      <div
+        key={product.variant_id}
+        className="rounded-xl shadow-md hover:shadow-xl transition p-4 flex flex-col items-center cursor-pointer bg-white"
+        onClick={() => setSelectedProduct(product)}
+      >
+        <img
+          src={product.image}
+          alt={product.variant_name}
+          className="w-full h-48 object-contain mb-3 rounded-lg"
+        />
+        <h3 className="text-xs text-center text-gray-800 mb-2">
+          {product.variant_name}
+        </h3>
+        <div className="flex items-center justify-between w-full px-2 mb-2">
+          <p className="text-green-600 font-bold text-lg">
+            ₹{product.price.toLocaleString()}
+          </p>
+          <p className="text-gray-500 text-sm">{product.stock_sataus}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+</div>
+</div>
+
+
+
         <footer className="bg-white font-bold text-black px-4 sm:px-6 md:px-12 py-6 border-t">
       {/* Top Social Icons */}
       <div className="flex justify-center flex-wrap border-b pb-4 gap-3 sm:gap-4 text-xs sm:text-sm">

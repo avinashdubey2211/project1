@@ -45,6 +45,8 @@ import Wishlist from './Wishlist.jsx'
 import Address from './Address.jsx'
 import Contact from './Contact.jsx'
 import Account from './Account.jsx'
+import  Card  from './card.jsx'
+
 
 
 
@@ -92,7 +94,9 @@ function App() {
                    <Route path="/wishlist" element={<Wishlist/>} />
                     <Route path="/address" element={<Address/>} />
                     <Route path="/contact" element={<Contact/>} />
-<Route path="/account" element={<Account />} />  
+<Route path="/account" element={<Account />} />
+<Route path="/card" element={<Card />} />  
+
 
 
 

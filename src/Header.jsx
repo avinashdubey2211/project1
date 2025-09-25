@@ -291,7 +291,7 @@ export default function Header() {
             col2={{ title: "Tablets", items: ["iPad", "Samsung Tab", "Lenovo Tab", "Budget Tablets"] }}
             col3={{ title: "Computer Accessories", items: ["Keyboards", "Mice", "Monitors", "Printers"] }}
             col4={{ title: "Top Brands", items: ["Apple", "Dell", "HP", "Lenovo", "Asus"] }}
-            img="https://img-prd-pim.poorvika.com/navigation/Apple-Macbook-Air-M3.webp"
+            img="https://img-prd-pim.poorvika.com/cdn-cgi/image/width=140,height=140,quality=75/product/hp-victus-gaming-amd-ryzen-5-5600h-windows-11-home-laptop-15-fb0185ax-m7h6n0mica-silver-8gb-512gb-right-view.png"
           />
         </div>
 
@@ -342,7 +342,7 @@ export default function Header() {
             col2={{ title: "Cleaning", items: ["Vacuum Cleaners", "Dishwashers"] }}
             col3={{ title: "Brands", items: ["LG", "Samsung", "Whirlpool", "IFB"] }}
             col4={{ title: "Premium Range", items: ["Smart ACs", "Smart Refrigerators"] }}
-            img="https://img-prd-pim.poorvika.com/navigation/Samsung-Refrigerator.webp"
+            img="https://img-prd-pim.poorvika.com/cdn-cgi/image/width=131,height=131,quality=75/product/lg-14-place-settings-with-truesteam-dishwasher-silver-dfb532fp-front-closed.png"
           />
         </div>
 
@@ -360,6 +360,7 @@ export default function Header() {
             col3={{ title: "Voice Assistants", items: ["Alexa", "Google Home"] }}
             col4={{ title: "Other Devices", items: ["VR Headsets", "Smart Glasses"] }}
             img="https://img-prd-pim.poorvika.com/navigation/Boat-Wave-Astra-3-Smartwatch.jpg"
+            
           />
         </div>
 
@@ -376,7 +377,7 @@ export default function Header() {
             col2={{ title: "Health Devices", items: ["BP Monitors", "Oximeters", "Thermometers"] }}
             col3={{ title: "Brands", items: ["Philips", "Braun", "Panasonic"] }}
             col4={{ title: "Fitness", items: ["Massagers", "Weighing Scales"] }}
-            img="https://img-prd-pim.poorvika.com/navigation/Philips-Trimmer.webp"
+            img="https://img-prd-pim.poorvika.com/navigation/Dyson-airwrap-available-at-poorvika.jpg"
           />
         </div>
       </nav>

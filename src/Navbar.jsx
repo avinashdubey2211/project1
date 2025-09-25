@@ -230,6 +230,10 @@ const Navbar = () => {
   const [signOpen, setSignOpen] = useState(false);
   const [pincode, setPincode] = useState("");
 
+  const handleClick = () => {
+    setShowCartModal(true);  
+    navigate("/card");       
+  };
   const navigate=useNavigate()
 
   return (
@@ -289,13 +293,16 @@ const Navbar = () => {
           {/* Cart */}
           <div
             className="flex items-center gap-2 cursor-pointer"
-            onClick={() => setShowCartModal(true)}
+            onClick={handleClick}
           >
             <div className="hidden sm:flex flex-col leading-tight">
               <span>0 Items</span>
               <span>₹ 0</span>
+
             </div>
             <FaShoppingCart className="text-xl md:text-2xl" />
+                        
+
           </div>
 
           {/* Account */}
@@ -402,13 +409,14 @@ const Navbar = () => {
       </Dialog>
 
       {/* Cart Modal */}
-      <Dialog
+      {/* <Dialog
         open={showCartModal}
         onClose={() => setShowCartModal(false)}
         maxWidth="sm"
+        
         fullWidth
       >
-        <div className="bg-white text-center p-6 relative">
+        <div className="bg-white text-center  p-6 relative">
           <button
             onClick={() => setShowCartModal(false)}
             className="absolute top-3 right-3 text-black text-xl font-bold"
@@ -420,7 +428,7 @@ const Navbar = () => {
           </h2>
           <p className="text-gray-600">No items in your cart yet!</p>
         </div>
-      </Dialog>
+      </Dialog> */}
 
       {/* Sign In / Sign Up Modal */}
       <SignModal open={signOpen} handleClose={() => setSignOpen(false)} />
