@@ -190,7 +190,7 @@ const Home_Product = () => {
                onClick={() => navigate("/laptop_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Samsung-S25-banner.webp"
-    className="w-full h-48 md:h-72 lg:h-98 object-cover rounded"
+    className="w-full h-48 md:h-99 lg:h-98 object-cover rounded"
             />
           </div>
           <div className="flex flex-col gap-3">
@@ -231,7 +231,7 @@ const Home_Product = () => {
                            onClick={() => navigate("/laptop_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Healthy-Home-Appliances-web.webp"
-    className="w-full h-48 md:h-72 lg:h-98 object-cover rounded"
+    className="w-full h-48 md:h-99 lg:h-98 object-cover rounded"
             />
           </div>
           <div className="flex flex-col gap-3">
@@ -258,7 +258,7 @@ const Home_Product = () => {
                            onClick={() => navigate("/laptop_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Air-conditioner-web.webp"
-            className="w-full h-48 md:h-72 lg:h-94 object-cover rounded"
+            className="w-full h-48 md:h-99 lg:h-94 object-cover rounded"
             />
           </div>
           <div className="grid grid-cols-2 gap-3">
@@ -323,7 +323,7 @@ const Home_Product = () => {
                            onClick={() => navigate("/laptop_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Small-Appliances-web.webp"
-    className="w-full h-48 md:h-72 lg:h-98 object-cover rounded"
+    className="w-full h-48 md:h-82 lg:h-98 object-cover rounded"
             />
           </div>
         </div>

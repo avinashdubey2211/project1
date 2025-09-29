@@ -155,25 +155,25 @@ const Tv_Audio = () => {
             <img 
                             onClick={() => navigate("/mobile_all")}
 
-            src="https://img-prd-pim.poorvika.com/pageimg/party-speakers-web.webp" className='w-full h-40 sm:h-48 object-cover'/>
+            src="https://img-prd-pim.poorvika.com/pageimg/party-speakers-web.webp" className='w-full h-38 sm:h-48 object-cover'/>
             <img
                             onClick={() => navigate("/mobile_all")}
 
-             src="https://img-prd-pim.poorvika.com/pageimg/Bluetooth-speaker-web.webp" className='w-full h-40 sm:h-48 object-cover'/>
+             src="https://img-prd-pim.poorvika.com/pageimg/Bluetooth-speaker-web.webp" className='w-full h-38 sm:h-48 object-cover'/>
             <img 
                             onClick={() => navigate("/mobile_all")}
 
-            src="https://img-prd-pim.poorvika.com/pageimg/Sound-bar-web.webp" className='w-full h-40 sm:h-48 object-cover'/>
+            src="https://img-prd-pim.poorvika.com/pageimg/Sound-bar-web.webp" className='w-full h-38 sm:h-48 object-cover'/>
             <img                onClick={() => navigate("/mobile_all")}
 
-             src="https://img-prd-pim.poorvika.com/pageimg/headphone-and-Headsets-web.webp" className='w-full h-40 sm:h-48 object-cover'/>
+             src="https://img-prd-pim.poorvika.com/pageimg/headphone-and-Headsets-web.webp" className='w-full h-38 sm:h-48 object-cover'/>
           </div>
           {/* Right */}
           <div className='flex flex-col'>
             <img 
                                       onClick={() => navigate("/laptop_all")}
                    src="https://img-prd-pim.poorvika.com/pageimg/premium-sound-web.webp"
-    className="w-full h-48 md:h-72 lg:h-98 object-cover rounded"
+    className="w-full h-48 md:h-99 lg:h-98 object-cover rounded"
               
              />
           </div>
@@ -187,7 +187,7 @@ const Tv_Audio = () => {
              onClick={() => navigate("/laptop_all")}
 
             src="https://img-prd-pim.poorvika.com/pageimg/Experience-the-latest-in-sound-innovation.webp" 
-            className="w-full h-48 md:h-72 lg:h-98 object-cover rounded"
+            className="w-full h-48 md:h-99 lg:h-98 object-cover rounded"
                  
             />
           </div>
@@ -195,7 +195,7 @@ const Tv_Audio = () => {
             <img
                             onClick={() => navigate("/mobile_all")}
 
-             src="https://img-prd-pim.poorvika.com/pageimg/Smart-tvs-web.webp" className='w-full h-40 sm:h-48 object-cover'/>
+             src="https://img-prd-pim.poorvika.com/pageimg/Smart-tvs-web.webp" className='w-full h-38 sm:h-48 object-cover'/>
             <img
                             onClick={() => navigate("/mobile_all")}
 
@@ -226,7 +226,7 @@ const Tv_Audio = () => {
             <img 
                onClick={() => navigate("/laptop_all")}
 
-            src="https://img-prd-pim.poorvika.com/pageimg/smart-tv-Web.webp" className='w-full h-60 sm:h-96 object-cover'/>
+            src="https://img-prd-pim.poorvika.com/pageimg/smart-tv-Web.webp" className='w-full h-60 sm:h-96 md:h-99 object-cover'/>
           </div>
           <div className='flex flex-col gap-3'>
             <img
@@ -248,7 +248,7 @@ const Tv_Audio = () => {
                onClick={() => navigate("/laptop_all")}
 
              src="https://img-prd-pim.poorvika.com/pageimg/Stream-play.webp" 
-    className="w-full h-48 md:h-72 lg:h-98 object-cover rounded"
+    className="w-full h-48 md:h-99 lg:h-98 object-cover rounded"
               
             />
           </div>

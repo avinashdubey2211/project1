@@ -370,14 +370,14 @@ const Mobile_Page = () => {
   };
   return (
     <>
-  <div className="max-w-7xl mx-auto p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div className="max-w-7xl mx-auto p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-3 gap-8">
 
   {/* Left Side - Product Gallery */}
-  <div className="w-full lg:h-[80vh] border border-gray-400 flex flex-col items-center">
+  <div className="w-full lg:h-[80vh]  flex flex-col items-center">
     <img
       src="https://img-prd-pim.poorvika.com/cdn-cgi/image/width=350,height=350,quality=75/product/Apple-iPhone-17-Pro-Max-Cosmic-Orange-256GB-front-back-view.png"
       alt="iPhone 17 Pro Max"
-      className="w-full max-w-xs lg:max-w-full rounded-lg object-contain"
+      className="w-full max-w-xs sm:max-w-sm  md:border    md:max-w-md lg:w-full rounded-lg object-contain"
     />
     <div className="flex gap-3 mt-4 justify-center flex-wrap">
       {[1, 2, 3].map((i) => (
@@ -392,25 +392,22 @@ const Mobile_Page = () => {
   </div>
 
   {/* Middle - Main Details */}
-  <div className="lg:col-span-1 max-w-2xl mx-auto">
-    {/* Product Title */}
-    <h1 className="text-lg sm:text-xl font-semibold">
+  <div className="lg:col-span-1 max-w-2xl mx-auto flex flex-col gap-4">
+    <h1 className="text-lg sm:text-xl md:text-2xl font-semibold">
       Apple iPhone 17 Pro Max (Cosmic Orange, 256GB)
     </h1>
     <h3 className="text-xs sm:text-sm text-[#61d0fc]">From Apple Store</h3>
-    <p className="text-sm font-medium mt-1 flex flex-wrap gap-2">
+    <p className="text-sm font-medium flex flex-wrap gap-2">
       <span className="text-green-600">In Stock</span>
       <span className="text-xs text-gray-400">(Product Code: 51122)</span>
     </p>
     <p className="text-sm">Hurry few only left!</p>
 
-    {/* Price */}
     <div className="mt-3 flex items-center gap-3 flex-wrap">
-      <span className="text-lg sm:text-[20px] font-bold text-orange-600">₹1,49,900</span>
+      <span className="text-lg sm:text-[20px] md:text-2xl font-bold text-orange-600">₹1,49,900</span>
       <span className="line-through text-gray-500">₹1,60,900</span>
     </div>
 
-    {/* Pre-book Button */}
     <button className="mt-4 bg-[#1ea837] text-white px-3 py-1 sm:px-4 sm:py-2 font-bold text-sm sm:text-[14px] shadow hover:bg-green-700">
       Pre-Book: ₹5,000
     </button>
@@ -450,31 +447,27 @@ const Mobile_Page = () => {
       </p>
     </div>
 
-    {/* Offers, Storage, Delivery, Specs */}
-    <div className="mt-5 space-y-5">
-      {/* Storage */}
-      <div>
-        <h3 className="font-semibold mb-2 text-lg border-b pb-2">Storage</h3>
-        <div className="flex gap-2 sm:gap-4 flex-wrap">
-          {["256GB", "512GB", "1TB", "2TB"].map((size) => (
-            <p
-              key={size}
-              className="border border-gray-400 px-3 py-2 rounded-lg cursor-pointer hover:bg-gray-100 hover:border-orange-500 transition text-xs sm:text-sm"
-            >
-              {size}
-            </p>
-          ))}
-        </div>
+    {/* Storage */}
+    <div className="mt-5">
+      <h3 className="font-semibold mb-2 text-lg border-b pb-2">Storage</h3>
+      <div className="flex gap-2 sm:gap-4 flex-wrap">
+        {["256GB", "512GB", "1TB", "2TB"].map((size) => (
+          <p
+            key={size}
+            className="border border-gray-400 px-3 py-2 rounded-lg cursor-pointer hover:bg-gray-100 hover:border-orange-500 transition text-xs sm:text-sm"
+          >
+            {size}
+          </p>
+        ))}
       </div>
     </div>
   </div>
 
   {/* Right - Frequently Bought Together */}
-  <div className="w-full lg:w-[350px] border border-gray-300 rounded-lg shadow-md p-5 bg-white h-fit mt-6 lg:mt-0">
+  <div className="w-full lg:w-[350px] border border-gray-300 rounded-lg shadow-md p-5 bg-white h-fit mt-6 lg:mt-0  lg:top-20">
     <h3 className="font-semibold text-[15px] mb-3 border-b pb-2">
       Frequently Bought Together
     </h3>
-    {/* Items */}
     <div className="space-y-3">
       {[{
         name: "Apple AirPods Pro 2",
@@ -498,6 +491,7 @@ const Mobile_Page = () => {
         </div>
       ))}
     </div>
+
     {/* Warranty */}
     <div className="mt-4">
       <h4 className="font-semibold text-base mb-2 text-orange-600">Want to protect your product?</h4>
@@ -507,12 +501,12 @@ const Mobile_Page = () => {
       </label>
     </div>
 
-    {/* Pre-order button */}
     <button className="mt-6 w-full bg-green-600 text-white px-6 py-3 rounded-lg font-medium shadow hover:bg-green-700">
       Pre Order
     </button>
   </div>
 </div>
+
 <div className="w-full px-2 sm:px-6 lg:px-17 py-4">
   <div className="overflow-x-auto scrollbar-hide">
     <div className="flex gap-4 sm:gap-6 lg:gap-16 bg-[#fef2e6] py-3 px-4 rounded-lg shadow-sm min-w-max">
@@ -752,13 +746,13 @@ const Mobile_Page = () => {
         onClick={() => scroll("left")}
         className="p-2 rounded-full border bg-white hover:bg-gray-100 shadow"
       >
-        <ChevronLeft size={18} className="sm:size-20" />
+        <ChevronLeft size={18} className="sm:size-5 " />
       </button>
       <button
         onClick={() => scroll("right")}
         className="p-2 rounded-full border bg-white hover:bg-gray-100 shadow"
       >
-        <ChevronRight size={18} className="sm:size-20" />
+        <ChevronRight size={18} className="sm:size-5" />
       </button>
     </div>
   </div>
@@ -771,7 +765,7 @@ const Mobile_Page = () => {
     {allProducts.map((p) => (
       <div
         key={p.id}
-        className="min-w-[150px] sm:min-w-[180px] md:min-w-[200px] bg-white rounded-lg shadow hover:shadow-lg transition p-3 flex-shrink-0"
+        className="min-w-[150px] sm:min-w-[180px] md:min-w-[150px] bg-white rounded-lg shadow hover:shadow-lg transition p-3 flex-shrink-0"
       >
         {/* Image + Badge */}
         <div className="relative flex justify-center">

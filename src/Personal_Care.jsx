@@ -169,7 +169,7 @@ const Personal_Care = () => {
                           onClick={() => navigate("/mobile_all")}
 
             src="https://img-prd-pim.poorvika.com/pageimg/Healthcare-products-available-at-poorvika-67b4871f000c0.webp"
-            className="w-full h-[190px] sm:h-[350px] lg:h-[460px] object-cover rounded"
+            className="w-full h-[190px] sm:h-[350px] lg:h-[400px] object-cover rounded"
           />
         </div>
       )}

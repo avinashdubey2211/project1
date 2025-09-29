@@ -1407,7 +1407,7 @@ export default function Mobile_All() {
       {/* Slider */}
       <div className="relative w-full overflow-hidden">
         <img src={images[current]} alt="slider"
-          className="w-full h-40 sm:h-56 md:h-72 lg:h-80 object-cover transition-all duration-700"
+          className="w-full h-40 sm:h-56 md:h-72 lg:h-80  p-1 object-cover transition-all duration-700"
         />
         <button onClick={prevSlide}
           className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 bg-amber-600 hover:bg-white p-2 sm:p-3 rounded-full shadow">

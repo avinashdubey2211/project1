@@ -140,7 +140,7 @@ const Kitchen_Product = () => {
   ];
 
   return (
-    <div className="w-full min-h-[78vh]  flex flex-col">
+    <div className="w-full min-h-[64vh]  flex flex-col">
       {/* Navbar */}
       <div className="w-full flex flex-col md:flex-row items-center justify-between mt-4 mb-6 px-4 md:px-8">
         <p className="text-[#e7640d] text-xl md:text-2xl font-bold mb-3 md:mb-0">
@@ -211,25 +211,25 @@ const Kitchen_Product = () => {
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Chimney-KA-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45 object-cover rounded"
             />
             <img
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Coffee-Makers-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45 object-cover rounded"
             />
             <img
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Electic-Kettle-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45 object-cover rounded"
             />
             <img
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Induction-cook-top-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45 object-cover rounded"
             />
           </div>
           <div className="flex-1">
@@ -237,7 +237,7 @@ const Kitchen_Product = () => {
                onClick={() => navigate("/laptop_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Kitchen-appliances-new-60-off-web.webp"
-              className="w-full h-full object-cover rounded"
+              className="w-full h-93 object-cover rounded"
             />
           </div>
         </div>
@@ -258,23 +258,23 @@ const Kitchen_Product = () => {
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Food-Processor-KA-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45  object-cover rounded"
             />
             <img
               src="https://img-prd-pim.poorvika.com/pageimg/Wet-grinder-KA-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45  object-cover rounded"
             />
             <img
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Blender-KA-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45  object-cover rounded"
             />
             <img
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Juicers-KA-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45  object-cover rounded"
             />
           </div>
         </div>
@@ -287,25 +287,25 @@ const Kitchen_Product = () => {
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Pressure-cooker-KA-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45 object-cover rounded"
             />
             <img
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Electric-cooker-KA-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45 object-cover rounded"
             />
             <img
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Egg-boiler-KA-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45 object-cover rounded"
             />
             <img
                             onClick={() => navigate("/mobile_all")}
 
               src="https://img-prd-pim.poorvika.com/pageimg/Idy-maker-KA-web.webp"
-              className="w-full h-40 object-cover rounded"
+              className="w-full h-45 object-cover rounded"
             />
           </div>
           <div className="flex-1">

@@ -11,6 +11,7 @@ import {
 } from "react-icons/fa";
 import { FaRegCopyright } from "react-icons/fa";
     import { IoIosArrowDown } from "react-icons/io";
+import { useNavigate } from "react-router-dom";
 
 
 
@@ -24,6 +25,8 @@ const product_list = [
     id: 1,
     "variant_name": "ASUS TUF Gaming A15 AMD Ryzen 7 7445HS Windows 11 Home Laptop, FA506NCG-HN200WS ( Graphite Black,16GB-512GB )",
     color: "Graphite Black,16GB-512GB",
+         path: "./mobile_page",
+
     price: "₹72,990",
     off: "26% OFF",
         "stock_sataus": "In-stock",
@@ -3790,6 +3793,8 @@ const Laptop_All = () => {
   const [selectedProduct, setSelectedProduct] = useState(null);
   const [priceRange, setPriceRange] = useState([10001, 80001]);
   
+    const navigate = useNavigate();
+
   const [brandExpanded, setBrandExpanded] = useState(false);
 const [categoryExpanded, setCategoryExpanded] = useState(false);
 const [stockExpanded, setStockExpanded] = useState(false);
@@ -3846,14 +3851,14 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
       
 
 {/* Left Side - Filters */}
-<div className="md:sticky  border-2 border-gray-300  top-20 md:w-1/4 flex flex-col gap-3 bg-white p-2  shadow-lg max-h-[91vh] overflow-y-scroll">
+<div className="md:sticky  border-2 border-gray-300  top-20 md:w-1/3 lg:w-1/4 flex flex-col gap-3 bg-white p-2  shadow-lg max-h-[91vh] overflow-y-scroll">
   <h2 className="text-xl font-bold text-[#182c42] border-b border-gray-600 pb-3">
     Filters
   </h2>
 
   {/* Clear All */}
   <div className="flex justify-between items-center mb-4">
-    <span className="font-sans text-[#182c42] text-sm font-medium ">Applied Filters</span>
+    <span className="font-sans text-[#182c42] text-xs md:font-bold font-medium ">Applied Filters</span>
     <button
       onClick={() => {
         setSelectedFilters({
@@ -3866,7 +3871,7 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
         });
         setPriceRange([10001, 80001]);
       }}
-      className="text-orange-500  hover:underline"
+      className="text-orange-500 md:text-xs md:gap-3 hover:underline"
     >
       Clear All
     </button>
@@ -3928,10 +3933,10 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
       )}
     />
 
-   <div className="flex items-center justify-between text-[#574a51] font-bold py-4  gap-2 text-xs px-9">
-  <span>₹1,000</span>-
+   <div className="flex items-center justify-between md:justify-center text-[#574a51] font-bold py-4 md:text-xs gap-2 text-xs px-9">
+  <span >₹1,000</span>-
   <span>₹2,00,000</span>
-  <button className="font-sans text-base font-normal leading-5 text-[#ff6c00] rounded-3xl border border-[#898989] px-1 py-1 p-2">Go</button>
+  <button className="font-sans text-base font-normal leading-5 text-[#ff6c00]  md:text-xs rounded-3xl border border-[#898989] px-1 py-1 p-2">Go</button>
 </div>
 
   </div>
@@ -3983,22 +3988,26 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
       {/* Right Side - Products */}
     <div className="h-full w-full p-2">
   {/* Top Section */}
-  <button className="bg-[#ecfeea] font-sans text-xs font-normal leading-5 text-black border border-green-400 h-7 w-auto px-2">
-    SLUG:new-laptops
-  </button>
+<button className="bg-[#ecfeea] font-sans text-xs sm:text-sm font-normal leading-5 text-black border border-green-400 h-7 px-3 rounded">
+  SLUG: new-laptops
+</button>
 
-  <div className="w-full px-3 py-4">
-    <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-10 text-[14px] ">
-      <p className="whitespace-nowrap">Found - 155 of 14504</p>
+<div className="w-full px-3 py-4">
+  <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 md:gap-4 text-[12px] sm:text-[13px] md:text-[14px]">
+    {/* Left side */}
+    <p className="whitespace-nowrap font-medium text-gray-700">Found - 155 of 14504</p>
 
-      <div className="flex flex-wrap gap-6 items-center justify-start md:justify-end font-sans text-xs font-normal leading-4 text-black">
-        <p className="whitespace-nowrap">Most Relevant</p>
-        <p className="whitespace-nowrap">top review</p>
-        <p className="whitespace-nowrap">price high to low</p>
-        <p className="whitespace-nowrap">price low to high</p>
-      </div>
+    {/* Right side */}
+    <div className="flex flex-wrap gap-2 sm:gap-4 md:gap-6 items-center justify-start md:justify-end">
+      <p className="whitespace-nowrap hover:text-amber-600 cursor-pointer">Most Relevant</p>
+      <p className="whitespace-nowrap hover:text-amber-600 cursor-pointer">Top Review</p>
+      <p className="whitespace-nowrap hover:text-amber-600 cursor-pointer">Price High to Low</p>
+      <p className="whitespace-nowrap hover:text-amber-600 cursor-pointer">Price Low to High</p>
     </div>
   </div>
+</div>
+
+
 
   {/* Product Cards Section */}
   <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -4006,7 +4015,16 @@ const [processorExpanded, setProcessorExpanded] = useState(false);
       <div
         key={product.variant_id}
         className="rounded-xl shadow-md hover:shadow-xl transition p-4 flex flex-col items-center cursor-pointer bg-white"
-        onClick={() => setSelectedProduct(product)}
+        // onClick={() => setSelectedProduct(product)}
+
+        //           onClick={() => product.path && navigate(product.path)}
+onClick={() => {
+  setSelectedProduct(product);
+  if (product.path) {
+    navigate(product.path);
+  }
+}}
+
       >
         <img
           src={product.image}
